@@ -1,0 +1,132 @@
+:root {
+  --white: hsl(0, 0%, 100%);
+  --stone100: hsl(30, 54%, 90%);
+  --stone150: hsl(30, 18%, 87%);
+  --stone600: hsl(30, 10%, 34%);
+  --stone900: hsl(24, 5%, 18%);
+  --brown800: hsl(14, 45%, 36%);
+  --rose800: hsl(332, 51%, 32%);
+  --rose50: hsl(330, 100%, 98%);
+
+  --ff-outfit: 'Outfit', sans-serif;
+  --ff-young: 'Young Serif', sans-serif;
+  --fw-400: 400;
+  --fw-600: 600;
+  --fw-700: 700;
+}
+html {
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  background-color: var(--stone100);
+  font-family: var(--ff-outfit);
+  padding: 2rem 1rem;
+  color:var(--stone600);
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  line-height: 1.8rem;
+}
+h1 { font-size: 2.4rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+h1, h2, h3 {
+  font-family: var(--ff-young);
+}
+h1 {
+  color: var(--stone900);
+  margin-bottom: 1rem;
+  line-height: 1em;
+}
+h2, h3 {
+  color:var(--brown800);
+}
+h4 {
+  color: var(--rose800);
+  padding-left: 0.5rem;
+}
+.container {
+  background-color: var(--white);
+  margin: 5rem auto;
+  padding: 4rem;
+  width: 50vw;
+  border-radius: 10px;
+}
+img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.prep-time {
+  background-color: var(--rose50);
+  color: var(--stone600);
+  padding: 0.5em; 
+  border-radius: 10px;
+}
+.ingredients, .instructions {
+  border-bottom: 1px solid var(--stone150);
+  line-height: 1.5rem;
+}
+ul li::marker {
+  color: var(--brown800);
+  font-size: 0.7rem;
+}
+ol li::marker {
+  color: var(--brown800);
+  font-weight: var(--fw-700);
+}
+li {
+  color: var(--stone600);
+  padding-left: 1rem;
+}
+table {
+  border-bottom: 1px solid var(--stone150);
+  padding: 0.5em;
+}
+td {
+  width: 50em;
+}
+td.category {
+  width: 50%;
+}
+td.amount {
+  color: var(--brown800);
+  font-weight: var(--fw-700);
+  text-align: left;
+}
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+@media screen and (max-width: 768px) {
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--white);
+    }
+    .container {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    img {
+      border-radius: 0;
+      width: 100vw;
+      align-content: left;
+    }
+    h1, h2, h3, h4, p, ul, ol, li, table {
+      margin-inline: 1em;
+    }
+    .prep-time {
+      margin: 1.5em;
+    }
+    
+}
